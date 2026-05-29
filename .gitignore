@@ -1,0 +1,8 @@
+target/
+nbproject/private/
+build/
+dist/
+*.class
+*.war
+*.jar
+*.mp4

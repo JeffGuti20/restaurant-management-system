@@ -1,0 +1,63 @@
+:root{
+  --bc-brand:#6f1a0b;   /* bordó principal */
+  --bc-accent:#92221a;  /* acento vino */
+  --bc-text:#111;
+  --bc-white:#fff;
+}
+
+/* ===== Header en modo brand ===== */
+.bc-header{
+  background:var(--bc-brand) !important;
+  color:var(--bc-white) !important;
+  border-bottom:0 !important;
+}
+.bc-header a, .bc-header .brand-link{ color:var(--bc-white) !important; }
+.brand-name{ color:var(--bc-white) !important; }
+.avatar{ background:var(--bc-accent) !important; color:#fff !important; }
+.login-btn{ background:var(--bc-accent) !important; color:#fff !important; }
+.cart-btn, .logout-btn{ background:rgba(255,255,255,.15) !important; color:#fff !important; }
+
+/* Buscador sobre header oscuro */
+.search-input{
+  background:rgba(255,255,255,.1) !important;
+  color:#fff !important;
+  border:1px solid rgba(255,255,255,.25) !important;
+}
+.search-input::placeholder{ color:#eee !important; }
+.search-btn{ background:var(--bc-accent) !important; color:#fff !important; }
+.reset-btn{ background:#dc3545 !important; color:#fff !important; }
+
+/* Chips de categoría */
+.chip{ background:rgba(255,255,255,.15) !important; color:#fff !important; }
+.chip.active{ background:var(--bc-accent) !important; color:#fff !important; }
+
+/* Cards y botón agregar */
+.card{ background:#f7f3f2 !important; border:1px solid #efdfdd !important; }
+.btn-add{ background:var(--bc-accent) !important; color:#fff !important; }
+.btn-add:hover{ filter:brightness(0.98); }
+.btn-add.disabled{ background:#b3b3b3 !important; pointer-events:none; }
+
+/* ===== Paginación del menú ===== */
+.menu-pagination{
+  margin:22px 0;
+  padding:10px 0;
+  display:flex; align-items:center; justify-content:space-between;
+  border-top:1px solid #efdfdd;
+}
+.menu-pagination__list{
+  display:flex; gap:6px; list-style:none; padding:0; margin:0;
+}
+.menu-pagination__link{
+  display:inline-block; padding:8px 12px; border-radius:8px;
+  text-decoration:none; border:1px solid #efdfdd; color:var(--bc-text);
+  background:#fff;
+}
+.menu-pagination__item.is-active .menu-pagination__link{
+  background:var(--bc-brand); color:#fff; border-color:var(--bc-brand);
+}
+.menu-pagination__item.is-disabled .menu-pagination__link{
+  opacity:.5; pointer-events:none;
+}
+
+/* Modal (por si lo abres desde el header/menu) */
+.modal-content h2{ color:var(--bc-brand); }
